@@ -1,0 +1,5 @@
+SELECT Name, Amount, Customer_Budget__c
+FROM Opportunity
+WHERE IsClosed = FALSE
+    AND FORMULA('Amount - Customer_Budget__c') > 0
+    AND Customer_Budget__c != NULL

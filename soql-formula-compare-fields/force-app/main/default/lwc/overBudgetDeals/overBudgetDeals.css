@@ -1,0 +1,78 @@
+.top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.query {
+    flex: 1 1 24rem;
+    overflow-x: auto;
+    padding: 0.25rem 0;
+    border-radius: 0.25rem;
+    background: #f3f3f3;
+    font-size: 1.125rem;
+    line-height: 1.4;
+}
+.line {
+    display: block;
+    padding: 0 0.75rem;
+    background: none;
+    color: #181818;
+    white-space: pre;
+}
+.key {
+    background: #d8e6fe;
+    font-weight: 700;
+}
+.check {
+    background: #cdefc4;
+    font-weight: 700;
+}
+.deals {
+    font-size: 1rem;
+}
+.deals th,
+.deals td {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+.number {
+    text-align: right;
+}
+.gap {
+    font-weight: 700;
+}
+.no-budget > * {
+    background: #fef1ee;
+}
+.examples {
+    margin-top: 0.75rem;
+}
+.example {
+    display: grid;
+    grid-template-columns: max(30rem, 40%) auto 1fr;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.375rem 0;
+    border-top: 1px solid #e5e5e5;
+}
+.condition {
+    white-space: nowrap;
+    background: none;
+    color: #181818;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.result {
+    font-size: 1.0625rem;
+    line-height: 1.3;
+}
+.accepted {
+    color: #2e6b1f;
+    font-weight: 700;
+}
+.rejected {
+    color: #b60554;
+    font-weight: 600;
+}

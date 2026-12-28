@@ -1,0 +1,74 @@
+<template>
+    <lightning-card title="Deals priced above the customer's budget" icon-name="standard:opportunity">
+        <div class="slds-var-p-horizontal_medium">
+            <div class="top slds-var-m-bottom_x-small">
+                <pre class="query" aria-label="Query used"><template for:each={queryLines} for:item="line"><code key={line.id} class={line.style}>{line.text}</code></template></pre>
+                <lightning-input
+                    type="toggle"
+                    label="Skip deals with no budget"
+                    message-toggle-active="On"
+                    message-toggle-inactive="Off"
+                    checked={skipNoBudget}
+                    onchange={handleToggle}
+                ></lightning-input>
+            </div>
+
+            <div lwc:if={loading} class="slds-is-relative slds-var-p-around_x-large">
+                <lightning-spinner alternative-text="Loading deals" size="medium"></lightning-spinner>
+            </div>
+            <p lwc:elseif={error} class="slds-text-color_error" role="alert">{error}</p>
+            <p lwc:elseif={empty}>No open deals are over budget.</p>
+            <table lwc:else class="deals slds-table slds-table_cell-buffer slds-table_bordered">
+                <thead>
+                    <tr class="slds-line-height_reset">
+                        <th scope="col">Deal</th>
+                        <th scope="col">Account</th>
+                        <th scope="col" class="number">Amount</th>
+                        <th scope="col" class="number">Customer budget</th>
+                        <th scope="col" class="number">Over by</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={rows} for:item="deal">
+                        <tr key={deal.id} class={deal.style}>
+                            <th scope="row"><a href={deal.url} data-id={deal.id} onclick={openDeal}>{deal.name}</a></th>
+                            <td>{deal.accountName}</td>
+                            <td class="number">
+                                <lightning-formatted-number value={deal.amount} format-style="currency" maximum-fraction-digits="0"></lightning-formatted-number>
+                            </td>
+                            <td class="number">
+                                <span lwc:if={deal.noBudget} class="slds-badge slds-theme_warning">No budget entered</span>
+                                <lightning-formatted-number lwc:else value={deal.budget} format-style="currency" maximum-fraction-digits="0"></lightning-formatted-number>
+                            </td>
+                            <td class="number gap">
+                                <lightning-formatted-number value={deal.gap} format-style="currency" maximum-fraction-digits="0"></lightning-formatted-number>
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+
+    <section class="examples slds-card slds-var-p-around_medium" aria-labelledby="examples-title">
+        <h2 id="examples-title" class="slds-text-heading_small slds-var-m-bottom_x-small">
+            What FORMULA() accepts <span class="slds-badge slds-var-m-left_x-small">Beta</span>
+        </h2>
+        <p lwc:if={examplesError} class="slds-text-color_error" role="alert">{examplesError}</p>
+        <ul>
+            <template for:each={exampleRows} for:item="example">
+                <li key={example.key} class="example" data-example={example.key}>
+                    <code class="condition">{example.condition}</code>
+                    <lightning-button
+                        label="Run"
+                        aria-label={example.runLabel}
+                        data-key={example.key}
+                        disabled={example.running}
+                        onclick={runExample}
+                    ></lightning-button>
+                    <span class={example.style} role="status">{example.message}</span>
+                </li>
+            </template>
+        </ul>
+    </section>
+</template>
