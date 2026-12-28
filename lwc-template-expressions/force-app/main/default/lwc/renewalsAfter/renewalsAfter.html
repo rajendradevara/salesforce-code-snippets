@@ -1,0 +1,15 @@
+<template>
+    <p class="summary">At risk: <strong>{deals.filter((deal) => deal.closingSoon && 50 > deal.probability).length}</strong></p>
+    <ul>
+        <template for:each="{deals.filter((deal) => !soonOnly || deal.closingSoon)}" for:item="deal">
+            <li key={deal.id} class="{deal.closingSoon ? 'deal soon' : 'deal'}">
+                <span class="name">{deal.name}</span>
+                <span class="price">{deal.amount?.toLocaleString('en-US', { style: 'currency', currency: 'USD' }) ?? 'No amount'}</span>
+                <span class="account">{deal.account?.Name ?? 'No account yet'}</span>
+                <span class="days">Days left: {deal.daysLeft}</span>
+                <span class="label">{`${deal.stage} · ${deal.probability}% likely`}</span>
+                <span lwc:if="{deal.closingSoon && deal.probability < 50}" class="risk">Call first</span>
+            </li>
+        </template>
+    </ul>
+</template>

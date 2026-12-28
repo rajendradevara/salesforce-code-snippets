@@ -1,0 +1,15 @@
+<template>
+    <p class="summary">At risk: <strong>{atRiskCount}</strong></p>
+    <ul>
+        <template for:each={rows} for:item="deal">
+            <li key={deal.id} class={deal.style}>
+                <span class="name">{deal.name}</span>
+                <span class="price">{deal.price}</span>
+                <span class="account">{deal.accountName}</span>
+                <span class="days">Days left: {deal.daysLeft}</span>
+                <span class="label">{deal.label}</span>
+                <span lwc:if={deal.atRisk} class="risk">Call first</span>
+            </li>
+        </template>
+    </ul>
+</template>

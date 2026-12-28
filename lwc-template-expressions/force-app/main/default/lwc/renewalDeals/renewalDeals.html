@@ -1,0 +1,35 @@
+<template>
+    <lightning-card title="Deals to renew" icon-name="standard:opportunity">
+        <lightning-input
+            slot="actions"
+            type="toggle"
+            label="Closing soon only"
+            message-toggle-active="On"
+            message-toggle-inactive="Off"
+            checked={soonOnly}
+            onchange={handleToggle}
+        ></lightning-input>
+        <div class="slds-var-p-horizontal_medium">
+            <div lwc:if="{!deals.data && !deals.error}" class="slds-is-relative slds-var-p-around_x-large">
+                <lightning-spinner alternative-text="Loading deals" size="medium"></lightning-spinner>
+            </div>
+            <p lwc:elseif={deals.error} class="slds-text-color_error" role="alert">
+                {deals.error.body?.message ?? 'Could not load the deals.'}
+            </p>
+            <p lwc:elseif="{deals.data.length === 0}">No open renewals.</p>
+            <template lwc:else>
+                <p lwc:if="{soonOnly && !deals.data.some((deal) => deal.closingSoon)}">Nothing closes in the next 30 days.</p>
+                <div class="sides">
+                    <section aria-labelledby="before">
+                        <h2 id="before" class="side-title">Before: getters in JavaScript</h2>
+                        <c-renewals-before deals={deals.data} soon-only={soonOnly}></c-renewals-before>
+                    </section>
+                    <section aria-labelledby="after">
+                        <h2 id="after" class="side-title">After: template expressions</h2>
+                        <c-renewals-after deals={deals.data} soon-only={soonOnly}></c-renewals-after>
+                    </section>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
