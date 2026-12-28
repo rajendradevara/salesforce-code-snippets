@@ -6,6 +6,8 @@ The same list of renewals, written twice. One component prepares its rows in Jav
 
 ![The demo page showing the same four deals on both sides](images/deals-to-renew.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543167294152146945) for the video.
+
 ## The snippets
 
 ### 1. Before: a getter prepares every row
