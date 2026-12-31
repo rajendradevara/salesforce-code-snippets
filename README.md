@@ -4,6 +4,7 @@ Small, tested Salesforce examples. Each folder goes with one of my LinkedIn post
 
 | Topic | What it shows | Release | Post |
 | --- | --- | --- | --- |
+| [User mode by default in Apex](apex-user-mode-default) | The same class on API 66.0 and 67.0, and two ways to be ready | Summer '26, API 67.0+ | Coming soon |
 | [Apex multiline strings and templates](apex-multiline-strings) | The same message with `String.format` and with `template()`, and what neither one escapes | Summer '26 (GA) | Coming soon |
 | [Third-party web components in LWC](lwc-external) | A signature pad used with `lwc:external`, and the errors to avoid | Winter '27 (GA) | Coming soon |
 | [Bigger Apex heap limits](apex-heap-limits) | The same import under the old and new limit, and how to record a heap error | Winter '27 (GA) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544309847127773184) |

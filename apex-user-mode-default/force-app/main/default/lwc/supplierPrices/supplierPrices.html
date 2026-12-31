@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="Supplier prices" icon-name="standard:product">
+        <div class="body">
+            <p>You are not allowed to see <b>Our cost</b>.</p>
+            <div class="buttons">
+                <template for:each={versions} for:item="version">
+                    <lightning-button key={version.value} label={version.label} value={version.value} onclick={handleLoad}></lightning-button>
+                </template>
+            </div>
+            <div aria-live="polite">
+                <template lwc:if={shown}>
+                    <h2>{shown.label}</h2>
+                    <p lwc:if={shown.error} class="error">{shown.error}</p>
+                    <table lwc:else>
+                        <thead><tr><th scope="col">Product</th><th scope="col">Price</th><th scope="col">Our cost</th></tr></thead>
+                        <tbody>
+                            <template for:each={shown.rows} for:item="row">
+                                <tr key={row.name}><td>{row.name}</td><td>{row.price}</td><td class={row.style}>{row.cost}</td></tr>
+                            </template>
+                        </tbody>
+                    </table>
+                    <p lwc:if={shown.margin} class="margin">Average margin: {shown.margin}%</p>
+                </template>
+            </div>
+        </div>
+    </lightning-card>
+</template>
