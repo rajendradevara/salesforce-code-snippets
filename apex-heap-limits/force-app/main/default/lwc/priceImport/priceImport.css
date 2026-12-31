@@ -1,0 +1,12 @@
+.body { padding: 0 1rem 1rem; font-size: 1rem; }
+.empty { margin-top: 1rem; }
+.run { margin-top: 0.75rem; padding: 0.6rem 0.9rem; border-left: 6px solid #747474; background: #f3f3f3; }
+.good { border-color: #2e844a; }
+.bad { border-color: #ba0517; }
+.title { font-weight: 700; }
+.track { height: 0.9rem; margin: 0.35rem 0; background: #d8d8d8; }
+.used { height: 100%; background: #747474; transition: width 0.6s; }
+.good .used { background: #2e844a; }
+.bad .used { background: #ba0517; }
+.bad p:last-child { color: #8e030f; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .used { transition: none; } }

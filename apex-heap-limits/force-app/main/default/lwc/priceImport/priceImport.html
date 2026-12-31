@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Price list import" icon-name="standard:pricebook">
+        <div class="body">
+            <lightning-button variant="brand" label="Import now" onclick={importNow} disabled={busy}></lightning-button>
+            <lightning-button class="slds-m-left_small" label="Import in the background" onclick={importInBackground} disabled={busy}></lightning-button>
+            <p lwc:if={noRuns} class="empty">Choose an import to see how much memory it needs.</p>
+            <ul aria-live="polite">
+                <template for:each={runs} for:item="run">
+                    <li key={run.id} class={run.card}>
+                        <p class="title">{run.title}</p>
+                        <div class="track" aria-hidden="true"><div class="used" style={run.style}></div></div>
+                        <p>{run.detail}</p>
+                    </li>
+                </template>
+            </ul>
+        </div>
+    </lightning-card>
+</template>

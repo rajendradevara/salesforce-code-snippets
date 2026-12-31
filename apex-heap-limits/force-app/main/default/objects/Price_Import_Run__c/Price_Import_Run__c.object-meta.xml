@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Price Import Run</label>
+    <pluralLabel>Price Import Runs</pluralLabel>
+    <description>Outcome of a background price import in the Apex heap demo.</description>
+    <nameField>
+        <label>Run</label>
+        <type>AutoNumber</type>
+        <displayFormat>RUN-{0000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+</CustomObject>

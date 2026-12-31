@@ -4,6 +4,7 @@ Small, tested Salesforce examples. Each folder goes with one of my LinkedIn post
 
 | Topic | What it shows | Release | Post |
 | --- | --- | --- | --- |
+| [Bigger Apex heap limits](apex-heap-limits) | The same import under the old and new limit, and how to record a heap error | Winter '27 (GA) | Coming soon |
 | [LWC template expressions](lwc-template-expressions) | The same list with getters and with logic in the template | Winter '27 (GA), API 66.0+ | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543170249735434240) |
 | [Compare two fields in SOQL](soql-formula-compare-fields) | `FORMULA()` in a WHERE clause, with no helper formula field | Winter '27 (Beta) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541831795210711041) |
 
