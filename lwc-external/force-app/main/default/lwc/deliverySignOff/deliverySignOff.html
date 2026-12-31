@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Delivery 1042" icon-name="standard:shipment">
+        <div class="body">
+            <p>12 desk lamps to Harbor Street Studio</p>
+            <template lwc:if={ready}>
+                <signature-pad
+                    lwc:external
+                    lwc:ref="pad"
+                    class="pad"
+                    label="Received by"
+                    pen={pen}
+                    onsigned={handleSigned}
+                ></signature-pad>
+            </template>
+            <p lwc:if={error} class="error" role="alert">{error}</p>
+            <div class="actions">
+                <lightning-button label="Clear" onclick={handleClear} disabled={unsigned}></lightning-button>
+                <lightning-button variant="brand" label="Confirm delivery" onclick={handleConfirm} disabled={unsigned}></lightning-button>
+                <p class="status" aria-live="polite">{status}</p>
+            </div>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Opens the delivery sign-off demo page.</description>
+    <label>Delivery Sign-Off</label>
+    <tabSettings>
+        <tab>Delivery_Sign_Off</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>

@@ -1,0 +1,5 @@
+.body { padding: 0 1rem 1rem; font-size: 1rem; }
+.pad { margin: 0.75rem 0; }
+.actions { display: flex; align-items: center; gap: 0.5rem; }
+.status { margin-left: 0.75rem; font-weight: 700; }
+.error { color: #8e030f; }
