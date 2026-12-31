@@ -6,6 +6,8 @@ The same JSON import, run under the old Apex heap limit and the new one, with ev
 
 ![The demo page: the import stopped under the old limit and finished under the new one](images/price-import.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544309847127773184) for the video.
+
 ## The snippets
 
 ### 1. See how much heap your code really needs
