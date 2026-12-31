@@ -1,0 +1,11 @@
+.body { padding: 0 1rem 1rem; font-size: 1rem; }
+.top { display: flex; align-items: center; gap: 0.5rem; }
+.result { margin-left: 1rem; font-size: 1.25rem; font-weight: 700; }
+.grid { display: grid; grid-template-columns: repeat(60, 1fr); gap: 2px; margin: 0.9rem 0 0.5rem; }
+.cell { height: 13px; background: #dcdcdc; transition: background 0.4s; }
+.job1 { background: #0b5cab; }
+.job2 { background: #2e844a; }
+.job3 { background: #8a4fd0; }
+.job4 { background: #c23800; }
+.key { color: #5c5c5c; }
+@media (prefers-reduced-motion: reduce) { .cell { transition: none; } }

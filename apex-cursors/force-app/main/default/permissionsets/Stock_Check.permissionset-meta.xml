@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>StockCheckController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Runs the stock check demo.</description>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Stock_Item__c.Checked_In_Job__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Stock_Item__c.Checked__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <label>Stock Check</label>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>true</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>Stock_Item__c</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    <tabSettings>
+        <tab>Stock_Check</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>

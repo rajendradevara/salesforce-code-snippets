@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Stock check" icon-name="standard:product_item">
+        <div class="body">
+            <div class="top">
+                <lightning-button label="Check with OFFSET" value="offset" onclick={handleStart} disabled={busy}></lightning-button>
+                <lightning-button label="Check with a cursor" value="cursor" variant="brand" onclick={handleStart} disabled={busy}></lightning-button>
+                <p class="result" aria-live="polite">{message}</p>
+            </div>
+            <div class="grid" role="img" aria-label={message}>
+                <template for:each={cells} for:item="cell">
+                    <i key={cell.id} class={cell.style}></i>
+                </template>
+            </div>
+            <p class="key">Each square is one item. The color shows which job checked it.</p>
+        </div>
+    </lightning-card>
+</template>
