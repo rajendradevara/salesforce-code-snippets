@@ -1,0 +1,9 @@
+.body { padding: 0 1rem 1rem; font-size: 1rem; }
+.inputs { display: flex; align-items: end; gap: 1.5rem; margin-bottom: 0.75rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.result { margin-top: 0.9rem; padding: 0.7rem 1rem; background: #f3f3f3; border-left: 6px solid #2e844a; }
+.bad { border-color: #ba0517; }
+.name { font-weight: 700; }
+pre { margin: 0.4rem 0 0; padding: 0; border: 0; background: none; white-space: pre-wrap; font: 1rem/1.45 Menlo, monospace; }
+.note { margin-top: 0.4rem; font-weight: 600; color: #2e844a; }
+.bad .note { color: #8e030f; }

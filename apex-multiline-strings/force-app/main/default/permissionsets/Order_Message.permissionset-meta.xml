@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>OrderMessageController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Opens the order message demo page and builds sample text.</description>
+    <label>Order Message</label>
+    <tabSettings>
+        <tab>Order_Message</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>

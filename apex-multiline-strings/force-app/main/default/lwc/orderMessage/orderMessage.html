@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Order message" icon-name="standard:email">
+        <div class="body">
+            <div class="inputs">
+                <lightning-input label="Customer" value={customer} onchange={handleCustomer} max-length="80"></lightning-input>
+                <lightning-input type="checkbox" label="Forget the delivery date" checked={forgetDate} onchange={handleForget}></lightning-input>
+            </div>
+            <div class="buttons">
+                <template for:each={kinds} for:item="kind">
+                    <lightning-button key={kind.value} label={kind.label} value={kind.value} onclick={handleBuild}></lightning-button>
+                </template>
+            </div>
+            <div lwc:if={result} class={result.style} aria-live="polite">
+                <p class="name">{result.label}</p>
+                <pre lwc:if={result.text}>{result.text}</pre>
+                <p lwc:if={result.note} class="note">{result.note}</p>
+            </div>
+        </div>
+    </lightning-card>
+</template>

@@ -4,6 +4,7 @@ Small, tested Salesforce examples. Each folder goes with one of my LinkedIn post
 
 | Topic | What it shows | Release | Post |
 | --- | --- | --- | --- |
+| [Apex multiline strings and templates](apex-multiline-strings) | The same message with `String.format` and with `template()`, and what neither one escapes | Summer '26 (GA) | Coming soon |
 | [Third-party web components in LWC](lwc-external) | A signature pad used with `lwc:external`, and the errors to avoid | Winter '27 (GA) | Coming soon |
 | [Bigger Apex heap limits](apex-heap-limits) | The same import under the old and new limit, and how to record a heap error | Winter '27 (GA) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544309847127773184) |
 | [LWC template expressions](lwc-template-expressions) | The same list with getters and with logic in the template | Winter '27 (GA), API 66.0+ | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543170249735434240) |
