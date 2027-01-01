@@ -6,6 +6,8 @@ Two identical classes, one on API version 66.0 and one on 67.0, run by a user wh
 
 ![The same query fails on API version 67.0](images/demo.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544602571508842496) for the video.
+
 ## The snippets
 
 ### 1. The code that behaves differently

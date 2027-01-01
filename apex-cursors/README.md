@@ -6,6 +6,8 @@ The same background job written with `OFFSET` and with an Apex cursor, run on 1,
 
 ![Each square is a record. OFFSET left half of them unchecked](images/demo.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544602709463797761) for the video.
+
 ## The snippets
 
 ### 1. Open the cursor once, in the constructor

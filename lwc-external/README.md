@@ -6,6 +6,8 @@ A standard web component, a signature pad, used inside a Lightning web component
 
 ![A delivery page with a signature drawn on the pad](images/demo.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544602192754860033) for the video.
+
 ## The snippets
 
 ### 1. Put the tag in your template

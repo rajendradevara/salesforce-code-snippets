@@ -6,6 +6,8 @@ The same order message built with `String.format` and with a multiline string an
 
 ![The demo page: template() stops and names the missing key](images/demo.png)
 
+Read the [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544602450175926272) for the video.
+
 ## The snippets
 
 ### 1. Before: quotes, plus signs and numbered gaps
